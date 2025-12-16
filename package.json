@@ -1,0 +1,25 @@
+{
+  "name": "vrt-sample",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "vrt": "reg-cli images/actual images/expected report -R report/index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Atsushi570/vrt-sample.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Atsushi570/vrt-sample/issues"
+  },
+  "homepage": "https://github.com/Atsushi570/vrt-sample#readme",
+  "devDependencies": {
+    "reg-cli": "^0.18.13"
+  }
+}
